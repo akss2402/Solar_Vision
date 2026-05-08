@@ -99,7 +99,8 @@ $ npm run dev
 ## Authors
 - Harsh Anand (@harshrox)
 - Ajay Tiwari (@AjaiTiwarii)
-- Ayush Bajpai (@GentleClash) 
+- Ayush Bajpai (@GentleClash)
+- Akash Chauhan (@akss2402)
 
 ---
 
